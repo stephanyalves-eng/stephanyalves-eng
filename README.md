@@ -271,7 +271,7 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #27 from stephanyalves-eng/feat/capability](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/a071b9f28c66e74de896b09ac853f9d378de8c0a) · <sub>Nov 27, 2026</sub>
+1. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #29 from stephanyalves-eng/style/design-system-charts](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/227f80f84a4a8d914af682bc852fd2577ee89fae) · <sub>Nov 28, 2026</sub>
 2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #33 from stephanyalves-eng/style/brand-figures](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/2516e4bbe5d405c7921e2cd1d0f2b09540d3934e) · <sub>Nov 27, 2026</sub>
 3. 🔨 [vendor-renewal-cockpit](https://github.com/stephanyalves-eng/vendor-renewal-cockpit): [Link the companion web app repository near the top](https://github.com/stephanyalves-eng/vendor-renewal-cockpit/commit/4c868fbf167f14e7051d188494b86b7f2448caf6) · <sub>Nov 26, 2026</sub>
 4. 🔨 [renewal-cockpit](https://github.com/stephanyalves-eng/renewal-cockpit): [Link the companion data repository near the top](https://github.com/stephanyalves-eng/renewal-cockpit/commit/2e8d2edd8c45340ad5af482d1850501ff540472c) · <sub>Nov 26, 2026</sub>
