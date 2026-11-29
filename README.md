@@ -174,10 +174,10 @@
 
 <!-- The list below is refreshed daily from the Medium and DEV feeds by .github/workflows/latest-writing.yml -->
 <!-- BLOG-POST-LIST:START -->
+- [AI extracts. Code calculates. You decide. Building a procurement copilot that never lets the LLM do the math](https://dev.to/stephanyalves/ai-extracts-code-calculates-you-decide-building-a-procurement-copilot-that-never-lets-the-llm-do-1eak) · <sub>Nov 28, 2026</sub>
 - [Which contracts renew before anyone decides?](https://medium.com/@stephany.alves/which-contracts-renew-before-anyone-decides-18a069556286?source=rss-47b95d0f4e54------2) · <sub>Nov 21, 2026</sub>
 - [I automated the monthly market brief I always wanted as an aerospace buyer.](https://dev.to/stephanyalves/i-automated-the-monthly-market-brief-i-always-wanted-as-an-aerospace-buyer-28hh) · <sub>Nov 11, 2026</sub>
-- [The Cheapest Quote Was the Most Expensive One](https://medium.com/@stephany.alves/the-cheapest-quote-was-the-most-expensive-one-d92bfcbec030?source=rss-47b95d0f4e54------2) · <sub>Nov 9, 2026</sub>
-- [Savings at 104% of target. Net of price increases, 61%.](https://medium.com/@stephany.alves/savings-at-104-of-target-net-of-price-increases-61-953a6827a392?source=rss-47b95d0f4e54------2) · <sub>Nov 3, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [The Cheapest Quote Was the Most Expensive One](https://medium.com/@stephany.alves/the-cheapest-quote-was-the-most-expensive-one-d92bfcbec030?source=rss-47b95d0f4e54------2) · <sub>Nov 9, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <sub>More on [Medium](https://medium.com/@stephany.alves) and [DEV](https://dev.to/stephanyalves).</sub>
 
