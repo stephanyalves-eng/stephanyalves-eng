@@ -52,7 +52,8 @@
 
 ### 01 · 🌱 Right now
 
-- 🔭 **Building:** a [should-cost model for wire harnesses and connectors](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost), including a backtest of copper price-adjustment clauses
+- 🔭 **Building:** a [mine-to-port planning model](https://github.com/stephanyalves-eng/p4-mine-to-port-planning) that maximizes margin across mine, rail and port, with Weibull-based fleet availability
+- ✅ **Just shipped:** a [should-cost model for wire harnesses and connectors](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost) with a copper clause backtest and a [Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmIwMGRjNWYtMWNiNC00ZjAwLTg4MmYtMzYyNTJhZDg3ODczIiwidCI6ImQ2OTBkMjc5LTMyY2YtNDFhMi04NGI5LTVjYWNmNWQxZTNkOSJ9&pageName=home)
 - 📊 **Maintaining:** [monthly procurement market briefs](https://github.com/stephanyalves-eng/procurement-market-briefs) in English and Brazilian Portuguese
 - 💬 **Ask me about:** should-cost, strategic sourcing, procurement, supplier quality, maintenance engineering, vendor management and procurement analytics
 - 🤝 **Open to:** Senior Procurement Analyst · Procurement Analyst · Strategic Sourcing Analyst · Supplier Quality Engineer · Data Analyst
