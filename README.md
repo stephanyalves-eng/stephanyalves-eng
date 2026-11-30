@@ -272,11 +272,11 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #34 from stephanyalves-eng/docs/case-study-v1](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/53afc05d50b08ebabc473cf107bbf41abc2de2af) · <sub>Nov 29, 2026</sub>
-2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #33 from stephanyalves-eng/style/brand-figures](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/2516e4bbe5d405c7921e2cd1d0f2b09540d3934e) · <sub>Nov 27, 2026</sub>
-3. 🔨 [vendor-renewal-cockpit](https://github.com/stephanyalves-eng/vendor-renewal-cockpit): [Link the companion web app repository near the top](https://github.com/stephanyalves-eng/vendor-renewal-cockpit/commit/4c868fbf167f14e7051d188494b86b7f2448caf6) · <sub>Nov 26, 2026</sub>
-4. 🔨 [renewal-cockpit](https://github.com/stephanyalves-eng/renewal-cockpit): [Link the companion data repository near the top](https://github.com/stephanyalves-eng/renewal-cockpit/commit/2e8d2edd8c45340ad5af482d1850501ff540472c) · <sub>Nov 26, 2026</sub>
-5. 🔨 [aeroquote-compass](https://github.com/stephanyalves-eng/aeroquote-compass): [Show the AeroQuote workflow with a GIF and screenshots](https://github.com/stephanyalves-eng/aeroquote-compass/commit/6b46cb4ec57c77e920119458a517f39858444218) · <sub>Nov 26, 2026</sub>
+1. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #27 from stephanyalves-eng/feat/fleet-in-lp](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/e75c38978fbb49fa619776aac99cfc2b03fb0e17) · <sub>Nov 30, 2026</sub>
+2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #37 from stephanyalves-eng/chore/remove-pbip](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/f692b70cb63f8e73cc58e71188d8714e642ef3cb) · <sub>Nov 30, 2026</sub>
+3. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #31 from stephanyalves-eng/docs/project-banners](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/c5b96bed3df76303bf28829a5a815a34a75a4f8d) · <sub>Nov 30, 2026</sub>
+4. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #36 from stephanyalves-eng/docs/media](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/75db9e7ab2cf8917582093b64beb113f799a33c9) · <sub>Nov 29, 2026</sub>
+5. 🔨 [vendor-renewal-cockpit](https://github.com/stephanyalves-eng/vendor-renewal-cockpit): [Link the companion web app repository near the top](https://github.com/stephanyalves-eng/vendor-renewal-cockpit/commit/4c868fbf167f14e7051d188494b86b7f2448caf6) · <sub>Nov 26, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
