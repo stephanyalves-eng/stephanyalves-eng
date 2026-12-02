@@ -275,11 +275,11 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #27 from stephanyalves-eng/feat/fleet-in-lp](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/e75c38978fbb49fa619776aac99cfc2b03fb0e17) · <sub>Nov 30, 2026</sub>
-2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #37 from stephanyalves-eng/chore/remove-pbip](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/f692b70cb63f8e73cc58e71188d8714e642ef3cb) · <sub>Nov 30, 2026</sub>
-3. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #31 from stephanyalves-eng/docs/project-banners](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/c5b96bed3df76303bf28829a5a815a34a75a4f8d) · <sub>Nov 30, 2026</sub>
-4. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #36 from stephanyalves-eng/docs/media](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/75db9e7ab2cf8917582093b64beb113f799a33c9) · <sub>Nov 29, 2026</sub>
-5. 🔨 [vendor-renewal-cockpit](https://github.com/stephanyalves-eng/vendor-renewal-cockpit): [Link the companion web app repository near the top](https://github.com/stephanyalves-eng/vendor-renewal-cockpit/commit/4c868fbf167f14e7051d188494b86b7f2448caf6) · <sub>Nov 26, 2026</sub>
+1. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #1 from stephanyalves-eng/dashboard-powerbi](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dd8d413a92dd7afa84bce3ca9df2459dac6848f7) · <sub>Dec 2, 2026</sub>
+2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #38 from stephanyalves-eng/feat/home-hero-image](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/7bab8c4663b3c62ce5888626716dd40775e354fe) · <sub>Dec 1, 2026</sub>
+3. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #30 from stephanyalves-eng/docs/align-blueprint](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/03ce5cdfaae9b6be5e2bfe4e78ef6ada60bfe9d5) · <sub>Dec 1, 2026</sub>
+4. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #31 from stephanyalves-eng/docs/project-banners](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/c5b96bed3df76303bf28829a5a815a34a75a4f8d) · <sub>Nov 30, 2026</sub>
+5. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #36 from stephanyalves-eng/docs/media](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/75db9e7ab2cf8917582093b64beb113f799a33c9) · <sub>Nov 29, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
