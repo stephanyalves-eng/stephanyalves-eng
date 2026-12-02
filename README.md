@@ -24,8 +24,8 @@
 </p>
 
 <p align="center">
-  I work where procurement, engineering and data meet: structuring complex supplier information<br/>
-  so that sourcing decisions can be made on evidence, and their impact can be measured.
+  I organize supplier information so sourcing decisions rest on evidence<br/>
+  and their impact can be measured.
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><h3>+5.5% over budget</h3><sub>and it is volume, not price: cloud usage grows 3.5%/month against 2% planned</sub></td>
+    <td align="center" width="33%"><h3>+5.5% over budget</h3><sub>driven by volume: cloud usage grows 3.5% a month against 2% planned, while prices came in below budget</sub></td>
     <td align="center" width="33%"><h3>BRL 1.04M / year</h3><sub>from acting on 15 contracts that renew within 120 days, more than the whole overrun</sub></td>
     <td align="center" width="33%"><h3>2 urgent decisions</h3><sub>decision deadlines in December; both contracts auto-renew if nobody acts</sub></td>
   </tr>
@@ -125,8 +125,8 @@
   <p>
     Aerospace procurement workspace that takes supplier quotations <b>from RFQ to a released purchase order</b>.<br/>
     AI extracts quotes into a fixed schema, the buyer confirms every critical field, and deterministic code computes<br/>
-    annual landed cost, eligibility and an explained recommendation. The PO is then checked against the approved decision,<br/>
-    revision-gated and released, with an exportable audit trail (PDF, Excel, CSV).
+    annual landed cost, eligibility and an explained recommendation. The PO is checked against the approved decision<br/>
+    and the drawing revision before release, and the audit trail exports the decision summary to PDF, Excel or CSV.
   </p>
   <p>
     <code>RFQ</code> → <code>AI extraction</code> → <code>Buyer validation</code> → <code>Landed cost & eligibility</code> → <code>Explained recommendation</code> → <code>PO Check</code> → <code>Release</code>
@@ -161,7 +161,7 @@
 | **Assembly line simulation for rate ramp-up** | Discrete-event simulation of a subassembly line moving from 42 to 47 aircraft per month, comparing line improvements by cost per additional unit. The current line makes 171.7 of 188 panels; rebalancing plus shorter repairs at the bottleneck meets demand for US$ 336 per extra panel, against US$ 755 for a sixth station. | `Python` `SimPy` `Discrete-event simulation` | ![Complete](https://img.shields.io/badge/✔_COMPLETE-06402B?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/p3-assembly-line-simulation) · [Case study](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/blob/main/docs/CASE_STUDY.md) · [A3 (PDF)](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/blob/main/reports/A3.pdf) |
 | **Mine-to-port planning and fleet reliability** | Linear programming model of a mine, rail and port network that maximizes margin within iron grade limits, uses shadow prices to rank bottlenecks and adds Weibull-based fleet availability. | `Python` `Linear programming` `Weibull` | ![In progress](https://img.shields.io/badge/IN_PROGRESS-2B2F2E?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/p4-mine-to-port-planning) |
 
-<p align="center"><b>Latest edition of the market briefs</b><br/><sub>Rebuilt automatically on the 16th of every month. These previews update by themselves.</sub></p>
+<p align="center"><b>Latest edition of the market briefs</b><br/><sub>A GitHub Action rebuilds them on the 16th of every month, and these previews follow each new edition.</sub></p>
 
 <p align="center">
   <a href="https://github.com/stephanyalves-eng/procurement-market-briefs/tree/main/editions"><img src="https://raw.githubusercontent.com/stephanyalves-eng/procurement-market-briefs/main/docs/images/latest-aerospace-en.png" alt="Aerospace Supply Market Brief, latest edition" width="32%" /></a>
@@ -300,7 +300,7 @@ Belo Horizonte, Brazil · [LinkedIn](https://www.linkedin.com/in/stephany-alves)
   <a href="https://calendar.app.google/y34oLpDbrQeJnDhh9"><img src="https://img.shields.io/badge/Book_a_30--min_call-Google_Meet-F6F3E8?style=for-the-badge&logo=googlecalendar&logoColor=white&labelColor=06402B" alt="Book a 30-min call on Google Meet"></a>
 </p>
 
-<sub>All public projects use synthetic or public data. No confidential company information.</sub>
+<sub>All public projects use synthetic or public data and contain no confidential company information.</sub>
 
 <br/>
 
