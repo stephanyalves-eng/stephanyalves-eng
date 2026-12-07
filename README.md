@@ -275,11 +275,11 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #1 from stephanyalves-eng/dashboard-powerbi](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dd8d413a92dd7afa84bce3ca9df2459dac6848f7) · <sub>Dec 2, 2026</sub>
-2. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #38 from stephanyalves-eng/feat/home-hero-image](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/7bab8c4663b3c62ce5888626716dd40775e354fe) · <sub>Dec 1, 2026</sub>
-3. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #30 from stephanyalves-eng/docs/align-blueprint](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/03ce5cdfaae9b6be5e2bfe4e78ef6ada60bfe9d5) · <sub>Dec 1, 2026</sub>
-4. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #31 from stephanyalves-eng/docs/project-banners](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/c5b96bed3df76303bf28829a5a815a34a75a4f8d) · <sub>Nov 30, 2026</sub>
-5. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #36 from stephanyalves-eng/docs/media](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/75db9e7ab2cf8917582093b64beb113f799a33c9) · <sub>Nov 29, 2026</sub>
+1. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #2 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dce5c3ceb46f079a764114e6602740218c761f20) · <sub>Dec 7, 2026</sub>
+2. 🔨 [brazil-resources-intelligence](https://github.com/stephanyalves-eng/brazil-resources-intelligence): [Merge pull request #1 from stephanyalves-eng/docs/portfolio-video](https://github.com/stephanyalves-eng/brazil-resources-intelligence/commit/cded0701bdc20611245f1e6eaf60750819533692) · <sub>Dec 7, 2026</sub>
+3. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #32 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/26afa64a9c9ec47c6de9b74a9150fe47dff65f86) · <sub>Dec 7, 2026</sub>
+4. 🔨 [flowforge-slp](https://github.com/stephanyalves-eng/flowforge-slp): [Merge pull request #1 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/flowforge-slp/commit/f92dc7e273a113e936451a9a5903bef87f0774ba) · <sub>Dec 7, 2026</sub>
+5. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #40 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/befc3c5303d4aab4b81aedf14ce91ffd4cd77e80) · <sub>Dec 7, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
