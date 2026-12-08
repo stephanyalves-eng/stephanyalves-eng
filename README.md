@@ -275,11 +275,11 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #2 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dce5c3ceb46f079a764114e6602740218c761f20) · <sub>Dec 7, 2026</sub>
-2. 🔨 [brazil-resources-intelligence](https://github.com/stephanyalves-eng/brazil-resources-intelligence): [Merge pull request #1 from stephanyalves-eng/docs/portfolio-video](https://github.com/stephanyalves-eng/brazil-resources-intelligence/commit/cded0701bdc20611245f1e6eaf60750819533692) · <sub>Dec 7, 2026</sub>
-3. 🔨 [p4-mine-to-port-planning](https://github.com/stephanyalves-eng/p4-mine-to-port-planning): [Merge pull request #32 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/commit/26afa64a9c9ec47c6de9b74a9150fe47dff65f86) · <sub>Dec 7, 2026</sub>
-4. 🔨 [flowforge-slp](https://github.com/stephanyalves-eng/flowforge-slp): [Merge pull request #1 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/flowforge-slp/commit/f92dc7e273a113e936451a9a5903bef87f0774ba) · <sub>Dec 7, 2026</sub>
-5. 🔨 [p1-wire-harness-should-cost](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost): [Merge pull request #40 from stephanyalves-eng/docs/readme-video](https://github.com/stephanyalves-eng/p1-wire-harness-should-cost/commit/befc3c5303d4aab4b81aedf14ce91ffd4cd77e80) · <sub>Dec 7, 2026</sub>
+1. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #34 from stephanyalves-eng/stephanyalves-eng-docs-update-technical-gui…](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/cfaa9a84cf6003899bab84c51a7519c7b9ddcaae) · <sub>Dec 8, 2026</sub>
+2. 🔨 [tcc-simplified-slp](https://github.com/stephanyalves-eng/tcc-simplified-slp): [Add Simplified SLP marble shop case study and portfolio video](https://github.com/stephanyalves-eng/tcc-simplified-slp/commit/c5cd0a34789b18c4777242519c23bcf3a0aab3ad) · <sub>Dec 8, 2026</sub>
+3. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #38 from stephanyalves-eng/docs/recall-share-wording](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/04ae9f27443ae2d8aaf0da36db8ec3479fc85f3e) · <sub>Dec 8, 2026</sub>
+4. 🔨 [procurement-market-briefs](https://github.com/stephanyalves-eng/procurement-market-briefs): [Merge pull request #3 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-market-briefs/commit/822f14bd013665318ee05d1c6065ad4b85c60cff) · <sub>Dec 7, 2026</sub>
+5. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #2 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dce5c3ceb46f079a764114e6602740218c761f20) · <sub>Dec 7, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
