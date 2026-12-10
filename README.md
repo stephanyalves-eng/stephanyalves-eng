@@ -275,11 +275,11 @@ Every project starts from a business question, organizes the data that answers i
 
 <!-- The list below is refreshed daily by .github/workflows/recent-activity.yml -->
 <!--START_SECTION:activity-->
-1. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #34 from stephanyalves-eng/stephanyalves-eng-docs-update-technical-gui…](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/cfaa9a84cf6003899bab84c51a7519c7b9ddcaae) · <sub>Dec 8, 2026</sub>
-2. 🔨 [tcc-simplified-slp](https://github.com/stephanyalves-eng/tcc-simplified-slp): [Add Simplified SLP marble shop case study and portfolio video](https://github.com/stephanyalves-eng/tcc-simplified-slp/commit/c5cd0a34789b18c4777242519c23bcf3a0aab3ad) · <sub>Dec 8, 2026</sub>
-3. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #38 from stephanyalves-eng/docs/recall-share-wording](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/04ae9f27443ae2d8aaf0da36db8ec3479fc85f3e) · <sub>Dec 8, 2026</sub>
-4. 🔨 [procurement-market-briefs](https://github.com/stephanyalves-eng/procurement-market-briefs): [Merge pull request #3 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-market-briefs/commit/822f14bd013665318ee05d1c6065ad4b85c60cff) · <sub>Dec 7, 2026</sub>
-5. 🔨 [procurement-analytics-olist](https://github.com/stephanyalves-eng/procurement-analytics-olist): [Merge pull request #2 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-analytics-olist/commit/dce5c3ceb46f079a764114e6602740218c761f20) · <sub>Dec 7, 2026</sub>
+1. 🔨 [tcc-simplified-slp](https://github.com/stephanyalves-eng/tcc-simplified-slp): [Merge pull request #1 from stephanyalves-eng/stephanyalves-eng-compliance-governance-revi…](https://github.com/stephanyalves-eng/tcc-simplified-slp/commit/86fcee704713f869f26bae46847f444af7a99571) · <sub>Dec 9, 2026</sub>
+2. 🔨 [fintech-analytics-lab](https://github.com/stephanyalves-eng/fintech-analytics-lab): [Merge pull request #1 from stephanyalves-eng/stephanyalves-eng-compliance-governance-revi…](https://github.com/stephanyalves-eng/fintech-analytics-lab/commit/94e813f5cf3021add1807669ac51b3e66083a41d) · <sub>Dec 9, 2026</sub>
+3. 🔨 [aeroquote-compass](https://github.com/stephanyalves-eng/aeroquote-compass): [Merge pull request #2 from stephanyalves-eng/stephanyalves-eng-governance-compliance-revi…](https://github.com/stephanyalves-eng/aeroquote-compass/commit/e3003bcea842812149926eb6e104bc4e64fa8c54) · <sub>Dec 9, 2026</sub>
+4. 🔨 [p3-assembly-line-simulation](https://github.com/stephanyalves-eng/p3-assembly-line-simulation): [Merge pull request #34 from stephanyalves-eng/stephanyalves-eng-docs-update-technical-gui…](https://github.com/stephanyalves-eng/p3-assembly-line-simulation/commit/cfaa9a84cf6003899bab84c51a7519c7b9ddcaae) · <sub>Dec 8, 2026</sub>
+5. 🔨 [p2-field-failure-spc](https://github.com/stephanyalves-eng/p2-field-failure-spc): [Merge pull request #38 from stephanyalves-eng/docs/recall-share-wording](https://github.com/stephanyalves-eng/p2-field-failure-spc/commit/04ae9f27443ae2d8aaf0da36db8ec3479fc85f3e) · <sub>Dec 8, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
