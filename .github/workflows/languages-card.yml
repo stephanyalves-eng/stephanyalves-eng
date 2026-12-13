@@ -1,7 +1,7 @@
 name: Languages card
 
-# Rebuilds assets/languages.svg from the languages of the public repositories,
-# with colors from the profile palette. Commits only when the numbers change.
+# Rebuilds assets/languages.svg and assets/languages-dark.svg from the languages of the
+# public repositories, with colors from the profile palette. Commits only when they change.
 
 on:
   schedule:
@@ -25,12 +25,12 @@ jobs:
         run: python .github/scripts/languages_card.py "${{ github.repository_owner }}" assets/languages.svg
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/languages.svg; then
+          if git diff --quiet -- assets/languages.svg assets/languages-dark.svg && [ -z "$(git status --porcelain -- assets/languages-dark.svg)" ]; then
             echo "No change in languages card"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/languages.svg
+          git add assets/languages.svg assets/languages-dark.svg
           git commit -m "Update languages card"
           git push

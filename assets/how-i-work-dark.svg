@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-labelledby="t d">
+  <title id="t">How I work</title>
+  <desc id="d">Signal, a business question; Structure, organized data; Decision, the choice it supports; Impact, what changed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C97A3A"/>
+    </marker>
+    <style>
+      .step { fill: #2B2F2E; stroke: #8FAF9E; stroke-opacity: .35; stroke-width: 1.5; }
+      .num { font: 500 12px 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; fill: #8FAF9E; letter-spacing: 1.5px; }
+      .name { font: 400 24px 'Newsreader', Georgia, 'Times New Roman', serif; fill: #FBF9F4; }
+      .note { font: 400 13px 'IBM Plex Sans', 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #C5D3CB; }
+      .link { stroke: #C97A3A; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="168.5" rx="8" fill="#06402B" stroke="#8FAF9E" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <g transform="translate(30 35)">
+    <rect class="step" width="180" height="100" rx="8"/>
+    <text class="num" x="18" y="28">01</text>
+    <text class="name" x="18" y="60">Signal</text>
+    <text class="note" x="18" y="84">a business question</text>
+  </g>
+  <g transform="translate(250 35)">
+    <rect class="step" width="180" height="100" rx="8"/>
+    <text class="num" x="18" y="28">02</text>
+    <text class="name" x="18" y="60">Structure</text>
+    <text class="note" x="18" y="84">data that answers it</text>
+  </g>
+  <g transform="translate(470 35)">
+    <rect class="step" width="180" height="100" rx="8"/>
+    <text class="num" x="18" y="28">03</text>
+    <text class="name" x="18" y="60">Decision</text>
+    <text class="note" x="18" y="84">the choice it supports</text>
+  </g>
+  <g transform="translate(690 35)">
+    <rect class="step" width="180" height="100" rx="8" style="fill:#F6F3E8;stroke:#F6F3E8;stroke-opacity:1"/>
+    <text class="num" x="18" y="28" style="fill:#8A4A1C">04</text>
+    <text class="name" x="18" y="60" style="fill:#06402B">Impact</text>
+    <text class="note" x="18" y="84" style="fill:#4F615A">what changed</text>
+  </g>
+
+  <line class="link" x1="212" y1="85" x2="246" y2="85" marker-end="url(#arrow)"/>
+  <line class="link" x1="432" y1="85" x2="466" y2="85" marker-end="url(#arrow)"/>
+  <line class="link" x1="652" y1="85" x2="686" y2="85" marker-end="url(#arrow)"/>
+</svg>

@@ -52,8 +52,7 @@
 
 ### 01 · 🌱 Right now
 
-- 🔭 **Building:** a [fintech analytics lab](https://github.com/stephanyalves-eng/fintech-analytics-lab) on synthetic data: payment authorization and routing in SQL, TPV and revenue forecasting, and A/B testing
-- ✅ **Just shipped:** a [mine-to-port planning model](https://github.com/stephanyalves-eng/p4-mine-to-port-planning) that ranks mine, rail, port and truck fleet constraints by shadow price, with a [Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjkyMDUyZmUtMjg4MS00YzQ2LWEyMzktMTQ0MzUwM2VlOTZmIiwidCI6ImQ2OTBkMjc5LTMyY2YtNDFhMi04NGI5LTVjYWNmNWQxZTNkOSJ9) and a monthly [S&OP deck](https://github.com/stephanyalves-eng/p4-mine-to-port-planning/blob/main/reports/sop_deck.pdf)
+- ✅ **Just shipped:** a [fintech analytics lab](https://github.com/stephanyalves-eng/fintech-analytics-lab) on synthetic data with three live apps: payment authorization and routing in SQL, TPV and revenue forecasting, and A/B testing
 - 📊 **Maintaining:** [monthly procurement market briefs](https://github.com/stephanyalves-eng/procurement-market-briefs) in English and Brazilian Portuguese
 - 💬 **Ask me about:** should-cost, strategic sourcing, procurement, supplier quality, maintenance engineering, vendor management and procurement analytics
 - 🤝 **Open to:** Senior Procurement Analyst · Procurement Analyst · Strategic Sourcing Analyst · Supplier Quality Engineer · Data Analyst
@@ -148,6 +147,30 @@
 
 ### 04 · 🧭 Selected work
 
+<!-- Cards rendered by .github/scripts/project_cards.py; edit PROJECTS there and run it again. -->
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/stephanyalves-eng/procurement-analytics-olist"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/olist-dark.svg">
+      <img src="assets/projects/olist.svg" alt="Procurement analytics on Olist: 60 of 633 sellers to act on first" width="100%" />
+    </picture></a></td>
+    <td width="50%"><a href="https://github.com/stephanyalves-eng/p4-mine-to-port-planning"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/mine-to-port-dark.svg">
+      <img src="assets/projects/mine-to-port.svg" alt="Mine-to-port planning: US$ 35.2M a month from more high-grade mine and rail capacity" width="100%" />
+    </picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/stephanyalves-eng/p1-wire-harness-should-cost"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/should-cost-dark.svg">
+      <img src="assets/projects/should-cost.svg" alt="Wire harness should-cost: USD 0.57M a year in savings potential" width="100%" />
+    </picture></a></td>
+    <td width="50%"><a href="https://github.com/stephanyalves-eng/p2-field-failure-spc"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/field-failure-spc-dark.svg">
+      <img src="assets/projects/field-failure-spc.svg" alt="Field failure and crimping SPC: Cpk 1.30 against 1.33 required" width="100%" />
+    </picture></a></td>
+  </tr>
+</table>
+
 | Project | What it shows | Stack | Status |
 |---|---|---|---|
 | **AeroQuote Compass** | Aerospace sourcing workspace that takes supplier quotes from RFQ to PO release. AI extracts quote data, buyers confirm critical fields, and deterministic rules calculate landed cost and check the PO. | `TypeScript` `React` `TanStack Start` `Supabase` | ![Live](https://img.shields.io/badge/●_LIVE-06402B?style=flat-square)<br/>[Live app](https://aeroquote-compass.lovable.app) · [Repo](https://github.com/stephanyalves-eng/aeroquote-compass) |
@@ -155,7 +178,7 @@
 | **DocuMind AI** | Reads text-based supplier proposals locally, extracts the commercial fields with the source quote and page, and compares two proposals. Ambiguous values and clauses it cannot compare go to human review. The browser demo runs 11 comparison scenarios on 12 synthetic PDFs. | `Python` `PyMuPDF` `pytest` `mypy` | ![Live](https://img.shields.io/badge/●_LIVE-06402B?style=flat-square)<br/>[Demo](https://stephanyalves-eng.github.io/documind-ai/) · [Repo](https://github.com/stephanyalves-eng/documind-ai) · [Case study](https://stephanyalves-eng.github.io/documind-ai/portfolio.html) |
 | **Procurement market briefs** | Six one-page decision briefs for procurement (aerospace supply market, Brazil EV supply chain, procurement performance, supplier quality, Six Sigma and non-conformance), rebuilt every month from Comex Stat, BLS PPI and BCB PTAX data, in English and Portuguese, by a GitHub Actions workflow. | `Python` `pandas` `Matplotlib` `Playwright` `GitHub Actions` | ![Live](https://img.shields.io/badge/●_LIVE-06402B?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/procurement-market-briefs) · [Editions](https://github.com/stephanyalves-eng/procurement-market-briefs/tree/main/editions) |
 | **Procurement analytics on Olist** | Reads 99k public Olist marketplace orders (Jan 2017 to Aug 2018) as a procurement problem, with the sellers as the supplier base. 17.7% of sellers hold 80% of spend, but only two material categories (3.7% of spend) depend on one seller. Measuring at delivery hides supplier failures: 78.8% of late dispatches still reached the customer on time. A scorecard of 633 sellers (77.1% of spend) narrows action to 60, whose problem is reliability rather than cost. | `SQL` `DuckDB` `Python` `pandas` `Plotly` `pytest` `Power BI` `DAX` | ![Complete](https://img.shields.io/badge/✔_COMPLETE-06402B?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/procurement-analytics-olist) · [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiN2UxODU2YzQtNDk1ZS00MGEzLWJkNjItZjk4YWQ4M2RiYThhIiwidCI6ImQ2OTBkMjc5LTMyY2YtNDFhMi04NGI5LTVjYWNmNWQxZTNkOSJ9) · [Findings](https://github.com/stephanyalves-eng/procurement-analytics-olist/blob/main/docs/findings.md) · [Summary (PDF)](https://github.com/stephanyalves-eng/procurement-analytics-olist/blob/main/reports/executive_summary.pdf) · [Kaggle](https://www.kaggle.com/code/stephanyalveseng/procurement-lens-on-olist-supplier-scorecard) · [Scorecard v1](https://github.com/stephanyalves-eng/procurement-analytics-olist/tree/scorecard-v1) |
-| **Fintech analytics lab** | Three projects on synthetic payment data: authorization rate, declines, retries and routing scenarios in SQL; TPV, revenue and margin forecasting, with ETS and SARIMA tested against baselines in a rolling-origin backtest; and an A/B testing lab with a preregistered protocol, sample ratio and power checks, guardrails and a launch decision. | `SQL` `DuckDB` `Python` `pytest` `GitHub Actions` | ![In progress](https://img.shields.io/badge/IN_PROGRESS-2B2F2E?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/fintech-analytics-lab) |
+| **Fintech analytics lab** | Three projects on synthetic payment data: authorization rate, declines, retries and routing scenarios in SQL; TPV, revenue and margin forecasting, with ETS and SARIMA tested against baselines in a rolling-origin backtest; and an A/B testing lab with a preregistered protocol, sample ratio and power checks, guardrails and a launch decision. | `SQL` `DuckDB` `Python` `Streamlit` `pytest` `GitHub Actions` | ![Live](https://img.shields.io/badge/●_LIVE-06402B?style=flat-square)<br/>[Payment app](https://sa-payment-intelligence.streamlit.app/) · [Forecasting app](https://sa-tpv-forecasting.streamlit.app/) · [A/B testing app](https://sa-ab-testing-lab.streamlit.app/) · [Repo](https://github.com/stephanyalves-eng/fintech-analytics-lab) |
 | **OpsAnomaly AI** | Anomaly scoring for operational sensor data with three methods (frozen MAD, past-only rolling median and MAD, Isolation Forest) and an eight-scenario stress suite covering drift, stuck sensors, missing data and outages. The labels mark injected anomalies, so the results test the pipeline, not real fault detection. | `Python` `Isolation Forest` `Gradio` `pytest` | ![Live](https://img.shields.io/badge/●_LIVE-06402B?style=flat-square)<br/>[Demo](https://opsanomaly-ai-demo.stephany-alves.workers.dev/) · [Repo](https://github.com/stephanyalves-eng/opsanomaly-ai) |
 | **Brazilian mining performance and market concentration** | SQL-first analysis of ANM open data (2010–2025, 2.43M CFEM royalty rows): price vs volume, commodity and state mix, and HHI concentration. Iron ore's share fell from 75.8% to 56.7%, VALE pays 70.6% of iron ore royalties, and a duplicate export in the Feb 2024 file would overstate 2024 growth (12.8% instead of 8.4%). 117 tests. | `SQL` `DuckDB` `Python` `pytest` `Tableau` | ![Complete](https://img.shields.io/badge/✔_COMPLETE-06402B?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/brazil-resources-intelligence/tree/main/mining-intelligence) · [Dashboard](https://public.tableau.com/app/profile/stephany.alves/viz/Brazilian_Mining_Performance/1ExecutiveOverview) |
 | **Brazilian oil and gas production analytics** | Python pipeline on ANP monthly production (1997–2026): growth regimes, regional concentration, stability and gas use. 97.6% of oil is offshore, more than half of the gas is now reinjected (54.4% in 2025) and flaring fell from 17.9% to 2.8%. 90 tests. | `Python` `pandas` `NumPy` `Matplotlib` `pytest` `Tableau` | ![Complete](https://img.shields.io/badge/✔_COMPLETE-06402B?style=flat-square)<br/>[Repo](https://github.com/stephanyalves-eng/brazil-resources-intelligence/tree/main/oil-gas-intelligence) · [Dashboard](https://public.tableau.com/app/profile/stephany.alves/viz/Brazilian_Oil_Gas_Production/1ProductionOverview) |
@@ -189,11 +212,27 @@
 
 ### 06 · ⚙️ How I work
 
-<img src="assets/how-i-work.svg" alt="Signal → Structure → Decision → Impact" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg">
+  <img src="assets/how-i-work.svg" alt="Signal → Structure → Decision → Impact" width="100%" />
+</picture>
 
 Every project starts from a business question, organizes the data that answers it, shows the decision it supports and states what changed. AI handles the repetitive work; calculations stay deterministic and every recommendation shows its reasoning.
 
-<img src="assets/principles.svg" alt="principles.md: 1. AI extracts. Code calculates. You decide. 2. Calculations stay deterministic. 3. Every recommendation shows its reasoning. 4. Synthetic or public data only." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
+  <img src="assets/principles.svg" alt="principles.md: 1. AI extracts. Code calculates. You decide. 2. Calculations stay deterministic. 3. Every recommendation shows its reasoning. 4. Synthetic or public data only." width="100%" />
+</picture>
+
+<details>
+<summary><b>Read the principles as text</b></summary>
+
+1. AI extracts. Code calculates. You decide.
+2. Calculations stay deterministic.
+3. Every recommendation shows its reasoning.
+4. Synthetic or public data only.
+
+</details>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
@@ -264,11 +303,20 @@ Every project starts from a business question, organizes the data that answers i
 <br/>
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=stephanyalves-eng&show_icons=true&count_private=true&hide_border=true&bg_color=F6F3E8&title_color=06402B&text_color=2B2F2E&icon_color=8A4A1C&ring_color=C97A3A&border_radius=8" width="48%" alt="GitHub stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=stephanyalves-eng&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;bg_color=06402B&amp;title_color=FBF9F4&amp;text_color=C5D3CB&amp;icon_color=8FAF9E&amp;ring_color=C97A3A&amp;border_radius=8">
+    <img src="https://github-stats-extended.vercel.app/api?username=stephanyalves-eng&show_icons=true&count_private=true&hide_border=true&bg_color=F6F3E8&title_color=06402B&text_color=2B2F2E&icon_color=8A4A1C&ring_color=C97A3A&border_radius=8" width="48%" alt="GitHub stats" />
+  </picture>
   <!-- Rebuilt daily by .github/workflows/languages-card.yml with colors from the profile palette -->
-  <img src="assets/languages.svg" width="48%" alt="Most used languages across public repositories" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img src="assets/languages.svg" width="48%" alt="Most used languages across public repositories" />
+  </picture>
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=stephanyalves-eng&hide_border=true&background=F6F3E8&ring=C97A3A&fire=C97A3A&currStreakNum=2B2F2E&sideNums=2B2F2E&currStreakLabel=06402B&sideLabels=4F615A&dates=4F615A&stroke=E7E2D9&border_radius=8" width="70%" alt="Commit streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=stephanyalves-eng&amp;hide_border=true&amp;background=06402B&amp;ring=C97A3A&amp;fire=C97A3A&amp;currStreakNum=FBF9F4&amp;sideNums=FBF9F4&amp;currStreakLabel=8FAF9E&amp;sideLabels=C5D3CB&amp;dates=C5D3CB&amp;stroke=3D6B58&amp;border_radius=8">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=stephanyalves-eng&hide_border=true&background=F6F3E8&ring=C97A3A&fire=C97A3A&currStreakNum=2B2F2E&sideNums=2B2F2E&currStreakLabel=06402B&sideLabels=4F615A&dates=4F615A&stroke=E7E2D9&border_radius=8" width="70%" alt="Commit streak" />
+  </picture>
 </div>
 
 **⚡ Recent activity**

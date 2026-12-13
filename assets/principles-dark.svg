@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="t d">
+  <title id="t">principles.md</title>
+  <desc id="d">1. AI extracts. Code calculates. You decide. 2. Calculations stay deterministic. 3. Every recommendation shows its reasoning. 4. Synthetic or public data only.</desc>
+  <defs>
+    <style>
+      .mono { font-family: 'IBM Plex Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; }
+      .tab { font-size: 13px; fill: #FBF9F4; font-weight: 500; }
+      .ln { font-size: 15px; fill: #8FAF9E; }
+      .kw { font-size: 17px; fill: #FBF9F4; font-weight: 600; }
+      .tx { font-size: 17px; fill: #C5D3CB; }
+      .cm { font-size: 13px; fill: #C5D3CB; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="8" fill="#06402B" stroke="#8FAF9E" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- window bar -->
+  <path d="M1.5 9 A7.5 7.5 0 0 1 9 1.5 H891 A7.5 7.5 0 0 1 898.5 9 V44 H1.5 Z" fill="#2B2F2E"/>
+  <line x1="1.5" y1="44" x2="898.5" y2="44" stroke="#8FAF9E" stroke-opacity=".35" stroke-width="1"/>
+  <circle cx="24" cy="22" r="6" fill="#4F615A"/>
+  <circle cx="44" cy="22" r="6" fill="#4F615A"/>
+  <circle cx="64" cy="22" r="6" fill="#C97A3A"/>
+  <rect x="92" y="10" width="132" height="34" rx="4" fill="#06402B"/>
+  <rect x="92" y="41" width="132" height="3" fill="#C97A3A"/>
+  <text class="mono tab" x="158" y="31" text-anchor="middle">principles.md</text>
+  <text class="mono cm" x="876" y="28" text-anchor="end">how I make sourcing decisions</text>
+
+  <!-- gutter -->
+  <line x1="62" y1="58" x2="62" y2="236" stroke="#8FAF9E" stroke-opacity=".35" stroke-width="1"/>
+
+  <text class="mono ln" x="44" y="88" text-anchor="end">1</text>
+  <text class="mono" x="80" y="88"><tspan class="kw">AI extracts.</tspan><tspan class="tx"> Code calculates. </tspan><tspan class="kw">You decide.</tspan></text>
+
+  <text class="mono ln" x="44" y="128" text-anchor="end">2</text>
+  <text class="mono" x="80" y="128"><tspan class="tx">Calculations stay </tspan><tspan class="kw">deterministic</tspan><tspan class="tx">.</tspan></text>
+
+  <text class="mono ln" x="44" y="168" text-anchor="end">3</text>
+  <text class="mono" x="80" y="168"><tspan class="tx">Every recommendation </tspan><tspan class="kw">shows its reasoning</tspan><tspan class="tx">.</tspan></text>
+
+  <text class="mono ln" x="44" y="208" text-anchor="end">4</text>
+  <text class="mono" x="80" y="208"><tspan class="kw">Synthetic or public data</tspan><tspan class="tx"> only.</tspan></text>
+
+  <!-- blinking cursor -->
+  <rect x="80" y="222" width="10" height="3" fill="#C97A3A">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,0 +1,27 @@
+name: Validate README
+
+# Runs .github/scripts/validate_readme.py on every push and pull request that touches the
+# README, its images or the scripts that generate them, and once a day to catch edits made
+# by the other workflows (their commits do not trigger workflows).
+
+on:
+  push:
+    paths: ["README.md", "assets/**", ".github/**"]
+  pull_request:
+    paths: ["README.md", "assets/**", ".github/**"]
+  schedule:
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python .github/scripts/validate_readme.py

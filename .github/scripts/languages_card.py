@@ -1,8 +1,11 @@
-"""Render assets/languages.svg: the share of code by language across the owner's public repositories.
+"""Render the languages card: the share of code by language across the owner's public repositories.
 
 Replaces the hosted top-languages card, whose fixed GitHub language colors made
 TypeScript, Python and PLpgSQL three near-identical blues. Colors here come from
 the profile palette and are assigned by rank, so neighbours always contrast.
+
+Writes a light card to <output.svg> and a dark one next to it (<output>-dark.svg), for the
+README's <picture> element to switch with the viewer's GitHub theme.
 
 Usage: GITHUB_TOKEN=... python .github/scripts/languages_card.py <username> <output.svg>
 """
@@ -15,11 +18,14 @@ from xml.sax.saxutils import escape
 
 MAX_LANGS = 6
 
-# Ranked palette: the chart categories of Stephany Alves Design System 2.0, ordered so neighbours contrast on the light card.
-PALETTE = ["#06402B", "#C97A3A", "#376C8C", "#8FAF9E", "#705477", "#8A4A1C"]
-OTHER_COLOR = "#A6B0A9"
-
-BG, BORDER, TITLE, TEXT, MUTED, TRACK = "#F6F3E8", "#E7E2D9", "#06402B", "#2B2F2E", "#4F615A", "#E7E2D9"
+# Stephany Alves Design System 2.0. Each palette is ranked so neighbouring segments contrast on its card.
+# The dark palette lightens Blue and Plum, which have too little contrast on Deep Forest.
+THEMES = {
+    "light": dict(bg="#F6F3E8", border="#E7E2D9", title="#06402B", text="#2B2F2E", muted="#4F615A", track="#E7E2D9",
+                  palette=["#06402B", "#C97A3A", "#376C8C", "#8FAF9E", "#705477", "#8A4A1C"], other="#A6B0A9"),
+    "dark": dict(bg="#06402B", border="#3D6B58", title="#FBF9F4", text="#F6F3E8", muted="#C5D3CB", track="#2B2F2E",
+                 palette=["#8FAF9E", "#C97A3A", "#7FA9C4", "#F6F3E8", "#A98DB0", "#D9A77E"], other="#6F857A"),
+}
 
 
 def api(path):
@@ -53,7 +59,8 @@ def top_shares(totals):
     return shares
 
 
-def render(shares):
+def render(shares, theme):
+    t = THEMES[theme]
     width, height, pad = 495, 200, 25
     bar_y, bar_w, bar_h = 62, width - 2 * pad, 10
     parts = [
@@ -61,15 +68,15 @@ def render(shares):
         '<title id="t">Most Used Languages</title>',
         '<desc id="d">' + escape(", ".join(f"{lang} {share:.1%}" for lang, share in shares)) + "</desc>",
         "<style>text{font-family:'IBM Plex Sans','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}"
-        f".title{{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-size:22px;font-weight:400;fill:{TITLE}}}"
-        f".lang{{font-size:13px;fill:{TEXT}}}.pct{{font-size:13px;fill:{MUTED}}}</style>",
-        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="{BG}" stroke="{BORDER}"/>',
+        f".title{{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-size:22px;font-weight:400;fill:{t['title']}}}"
+        f".lang{{font-size:13px;fill:{t['text']}}}.pct{{font-size:13px;fill:{t['muted']}}}</style>",
+        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="{t['bg']}" stroke="{t['border']}"/>',
         f'<text class="title" x="{pad}" y="38">Most Used Languages</text>',
         f'<clipPath id="bar"><rect x="{pad}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/></clipPath>',
-        f'<rect x="{pad}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" fill="{TRACK}"/>',
+        f'<rect x="{pad}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" fill="{t['track']}"/>',
         '<g clip-path="url(#bar)">',
     ]
-    colors = [OTHER_COLOR if lang == "Other" else PALETTE[i] for i, (lang, _) in enumerate(shares)]
+    colors = [t['other'] if lang == "Other" else t['palette'][i] for i, (lang, _) in enumerate(shares)]
     x = pad
     for (lang, share), color in zip(shares, colors):
         w = share * bar_w
@@ -90,9 +97,11 @@ def render(shares):
 
 def main():
     user, out = sys.argv[1], sys.argv[2]
-    svg = render(top_shares(language_bytes(user)))
-    with open(out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(svg)
+    shares = top_shares(language_bytes(user))
+    stem, ext = os.path.splitext(out)
+    for theme, path in (("light", out), ("dark", f"{stem}-dark{ext}")):
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(render(shares, theme))
 
 
 if __name__ == "__main__":
