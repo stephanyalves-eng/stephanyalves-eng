@@ -16,7 +16,6 @@
   <a href="https://www.kaggle.com/stephanyalveseng"><img src="https://img.shields.io/badge/Kaggle-stephanyalveseng-F6F3E8?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=06402B" alt="Kaggle"></a>
   <a href="https://huggingface.co/stephany-alves"><img src="https://img.shields.io/badge/Hugging_Face-stephany--alves-F6F3E8?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=06402B" alt="Hugging Face"></a>
   <a href="https://public.tableau.com/app/profile/stephany.alves/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-stephany.alves-F6F3E8?style=for-the-badge&labelColor=06402B" alt="Tableau Public"></a>
-  <img src="https://img.shields.io/badge/Location-Belo_Horizonte,_BR-F6F3E8?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=06402B" alt="Belo Horizonte, Brazil">
   <a href="https://github.com/stephanyalves-eng"><img src="https://img.shields.io/github/followers/stephanyalves-eng?label=Follow&style=for-the-badge&logo=github&color=F6F3E8&labelColor=06402B" alt="Follow on GitHub" title="Follow on GitHub"></a>
   <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dstephanyalves-eng&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=Profile%20views&style=for-the-badge&color=F6F3E8&labelColor=06402B&cacheSeconds=300" alt="Profile views">
   <!-- The counter only counts requests made through GitHub's image proxy, so this 1px copy is what records each visit; the badge above only displays the number. -->
@@ -259,17 +258,59 @@ Every project starts from a business question, organizes the data that answers i
 ![Supplier qualification](https://img.shields.io/badge/Supplier_qualification-06402B?style=flat-square)
 ![Lextegrity](https://img.shields.io/badge/Lextegrity-06402B?style=flat-square)
 
-**Data**
+**Data and BI**
 
+![SQL](https://img.shields.io/badge/SQL-06402B?style=flat-square&logo=postgresql&logoColor=C97A3A)
+![DuckDB](https://img.shields.io/badge/DuckDB-06402B?style=flat-square&logo=duckdb&logoColor=C97A3A)
+![Python](https://img.shields.io/badge/Python-06402B?style=flat-square&logo=python&logoColor=C97A3A)
+![pandas](https://img.shields.io/badge/pandas-06402B?style=flat-square&logo=pandas&logoColor=C97A3A)
+![NumPy](https://img.shields.io/badge/NumPy-06402B?style=flat-square&logo=numpy&logoColor=C97A3A)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-06402B?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-06402B?style=flat-square&logo=plotly&logoColor=C97A3A)
 ![Power BI](https://img.shields.io/badge/Power_BI-06402B?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-06402B?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-06402B?style=flat-square)
-![Advanced Excel](https://img.shields.io/badge/Advanced_Excel-06402B?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-2B2F2E?style=flat-square&logo=postgresql&logoColor=C97A3A)
-![Python](https://img.shields.io/badge/Python-2B2F2E?style=flat-square&logo=python&logoColor=C97A3A)
-![Tableau](https://img.shields.io/badge/Tableau-2B2F2E?style=flat-square)
-![Databricks](https://img.shields.io/badge/Databricks-2B2F2E?style=flat-square&logo=databricks&logoColor=C97A3A)
-![Git](https://img.shields.io/badge/Git-2B2F2E?style=flat-square&logo=git&logoColor=C97A3A)
-![GitHub](https://img.shields.io/badge/GitHub-2B2F2E?style=flat-square&logo=github&logoColor=C97A3A)
+![Tableau](https://img.shields.io/badge/Tableau-06402B?style=flat-square)
+![Excel and Solver](https://img.shields.io/badge/Excel_and_Solver-06402B?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-06402B?style=flat-square&logo=streamlit&logoColor=C97A3A)
+
+**Modeling and statistics**
+
+![Linear programming · PuLP](https://img.shields.io/badge/Linear_programming_·_PuLP-06402B?style=flat-square)
+![Discrete-event simulation · SimPy](https://img.shields.io/badge/Discrete--event_simulation_·_SimPy-06402B?style=flat-square)
+![Forecasting · statsmodels](https://img.shields.io/badge/Forecasting_·_statsmodels-06402B?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-06402B?style=flat-square&logo=scipy&logoColor=C97A3A)
+![Weibull reliability](https://img.shields.io/badge/Weibull_reliability-06402B?style=flat-square)
+![A/B testing](https://img.shields.io/badge/A%2FB_testing-06402B?style=flat-square)
+
+**Quality and continuous improvement**
+
+![SPC and Cpk](https://img.shields.io/badge/SPC_and_Cpk-06402B?style=flat-square)
+![Gage R&R](https://img.shields.io/badge/Gage_R%26R-06402B?style=flat-square)
+![PFMEA](https://img.shields.io/badge/PFMEA-06402B?style=flat-square)
+![8D](https://img.shields.io/badge/8D-06402B?style=flat-square)
+![Lean](https://img.shields.io/badge/Lean-06402B?style=flat-square)
+![Kaizen · A3](https://img.shields.io/badge/Kaizen_·_A3-06402B?style=flat-square)
+![Ishikawa](https://img.shields.io/badge/Ishikawa-06402B?style=flat-square)
+![5 Whys](https://img.shields.io/badge/5_Whys-06402B?style=flat-square)
+
+**Software and delivery**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-06402B?style=flat-square&logo=typescript&logoColor=C97A3A)
+![React](https://img.shields.io/badge/React-06402B?style=flat-square&logo=react&logoColor=C97A3A)
+![TanStack Start](https://img.shields.io/badge/TanStack_Start-06402B?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06402B?style=flat-square&logo=tailwindcss&logoColor=C97A3A)
+![Recharts](https://img.shields.io/badge/Recharts-06402B?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-06402B?style=flat-square&logo=supabase&logoColor=C97A3A)
+![Gradio](https://img.shields.io/badge/Gradio-06402B?style=flat-square&logo=gradio&logoColor=C97A3A)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-06402B?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-06402B?style=flat-square&logo=pytest&logoColor=C97A3A)
+![Vitest](https://img.shields.io/badge/Vitest-06402B?style=flat-square&logo=vitest&logoColor=C97A3A)
+![Playwright](https://img.shields.io/badge/Playwright-06402B?style=flat-square)
+![mypy](https://img.shields.io/badge/mypy-06402B?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-06402B?style=flat-square&logo=githubactions&logoColor=C97A3A)
+![Git](https://img.shields.io/badge/Git-06402B?style=flat-square&logo=git&logoColor=C97A3A)
+![GitHub](https://img.shields.io/badge/GitHub-06402B?style=flat-square&logo=github&logoColor=C97A3A)
 
 **Product and AI**
 
@@ -287,12 +328,7 @@ Every project starts from a business question, organizes the data that answers i
 ![Notion](https://img.shields.io/badge/Notion-06402B?style=flat-square&logo=notion&logoColor=C97A3A)
 ![Jira](https://img.shields.io/badge/Jira-06402B?style=flat-square&logo=jira&logoColor=C97A3A)
 
-**Process**
-
-![Lean](https://img.shields.io/badge/Lean-06402B?style=flat-square)
-![Kaizen and A3](https://img.shields.io/badge/Kaizen_·_A3-06402B?style=flat-square)
-![Ishikawa](https://img.shields.io/badge/Ishikawa-06402B?style=flat-square)
-![5 Whys](https://img.shields.io/badge/5_Whys-06402B?style=flat-square)
+<sub>Procurement tools come from four years in aerospace procurement; the other groups are what the projects above are built with.</sub>
 
 </div>
 
