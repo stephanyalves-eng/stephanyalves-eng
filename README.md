@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/stephany-alves"><img src="https://img.shields.io/badge/LinkedIn-stephany--alves-F6F3E8?style=for-the-badge&labelColor=06402B" alt="LinkedIn"></a>
   <a href="https://medium.com/@stephany.alves"><img src="https://img.shields.io/badge/Medium-%40stephany.alves-F6F3E8?style=for-the-badge&logo=medium&logoColor=white&labelColor=06402B" alt="Medium"></a>
+  <a href="https://signalstructuredispatch.substack.com/"><img src="https://img.shields.io/badge/Substack-Signal_%26_Structure_Dispatch-F6F3E8?style=for-the-badge&logo=substack&logoColor=white&labelColor=06402B" alt="Substack"></a>
   <a href="https://peerlist.io/stephanyalves"><img src="https://img.shields.io/badge/Peerlist-stephanyalves-F6F3E8?style=for-the-badge&logo=peerlist&logoColor=white&labelColor=06402B" alt="Peerlist"></a>
   <a href="https://dev.to/stephanyalves"><img src="https://img.shields.io/badge/DEV-stephanyalves-F6F3E8?style=for-the-badge&logo=devdotto&logoColor=white&labelColor=06402B" alt="DEV Community"></a>
   <a href="https://www.kaggle.com/stephanyalveseng"><img src="https://img.shields.io/badge/Kaggle-stephanyalveseng-F6F3E8?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=06402B" alt="Kaggle"></a>
@@ -381,7 +382,7 @@ Every project starts from a business question, organizes the data that answers i
 
 ### 10 · 📬 Contact
 
-Belo Horizonte, Brazil · [LinkedIn](https://www.linkedin.com/in/stephany-alves) · [Himalayas](https://himalayas.app/@stephanyalves) · [Medium](https://medium.com/@stephany.alves) · [Peerlist](https://peerlist.io/stephanyalves) · [DEV](https://dev.to/stephanyalves) · [Kaggle](https://www.kaggle.com/stephanyalveseng) · [Hugging Face](https://huggingface.co/stephany-alves) · [Tableau Public](https://public.tableau.com/app/profile/stephany.alves/vizzes)
+Belo Horizonte, Brazil · [LinkedIn](https://www.linkedin.com/in/stephany-alves) · [Himalayas](https://himalayas.app/@stephanyalves) · [Medium](https://medium.com/@stephany.alves) · [Substack](https://signalstructuredispatch.substack.com/) · [Peerlist](https://peerlist.io/stephanyalves) · [DEV](https://dev.to/stephanyalves) · [Kaggle](https://www.kaggle.com/stephanyalveseng) · [Hugging Face](https://huggingface.co/stephany-alves) · [Tableau Public](https://public.tableau.com/app/profile/stephany.alves/vizzes)
 
 <p align="center">
   <a href="https://calendar.app.google/y34oLpDbrQeJnDhh9"><img src="https://img.shields.io/badge/Book_a_30--min_call-Google_Meet-F6F3E8?style=for-the-badge&logo=googlecalendar&logoColor=white&labelColor=06402B" alt="Book a 30-min call on Google Meet"></a>
