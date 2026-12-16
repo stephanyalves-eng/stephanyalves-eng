@@ -1,6 +1,8 @@
 name: Latest writing
 
-# Refreshes the "Latest writing" list in README.md from the Medium, DEV and Substack feeds, newest first.
+# Refreshes the "Latest writing" list in README.md from the Medium, DEV and Substack feeds,
+# newest first, with .github/scripts/latest_writing.py. A feed that cannot be read is
+# skipped with a warning instead of failing the run. Commits only when the list changes.
 
 on:
   schedule:
@@ -15,10 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@v1
+      - uses: actions/setup-python@v5
         with:
-          feed_list: "https://medium.com/feed/@stephany.alves,https://dev.to/feed/stephanyalves,https://signalstructuredispatch.substack.com/feed"
-          max_post_count: 4
-          template: "$newline- [$title]($url) · <sub>$date</sub>"
-          date_format: "mmm d, yyyy"
-          commit_message: "Update latest writing"
+          python-version: "3.12"
+      - name: Rewrite the list
+        run: python .github/scripts/latest_writing.py README.md
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change in latest writing"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update latest writing"
+          git push
