@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub profile banner</title>
+<style>
+@font-face { font-family: 'Newsreader'; font-weight: 300 700; font-style: normal; src: url('fonts/Newsreader.ttf'); }
+@font-face { font-family: 'Newsreader'; font-weight: 300 700; font-style: italic; src: url('fonts/Newsreader-Italic.ttf'); }
+@font-face { font-family: 'IBM Plex Mono'; font-weight: 500; src: url('fonts/IBMPlexMono-Medium.ttf'); }
+@font-face { font-family: 'IBM Plex Mono'; font-weight: 400; src: url('fonts/IBMPlexMono-Regular.ttf'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 400; src: url('fonts/IBMPlexSans-Regular.ttf'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 500; src: url('fonts/IBMPlexSans-Medium.ttf'); }
+html, body { margin: 0; background: #06402B; }
+.bn { position: relative; width: 1600px; height: 400px; overflow: hidden; background: #06402B; color: #FBF9F4; }
+/* brand gesture: the concentric arcs, now behind the evidence column */
+.arc { position: absolute; right: -260px; top: -210px; width: 820px; height: 820px; }
+/* a quiet measurement grid on the right half */
+.grid { position: absolute; left: 820px; top: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(rgba(143,175,158,.16) 1.2px, transparent 1.2px); background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); }
+.sym { position: absolute; left: 88px; top: 136px; width: 112px; height: 112px; }
+.sym svg { width: 100%; height: 100%; display: block; }
+.txt { position: absolute; left: 232px; top: 84px; width: 640px; }
+.eyebrow { margin: 0; font: 500 18px/1.4 'IBM Plex Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #C5D3CB; }
+.name { margin: 14px 0 0; white-space: nowrap; font: 400 84px/1 'Newsreader', Georgia, serif; letter-spacing: -.014em; font-variation-settings: 'opsz' 72; }
+.lead { margin: 16px 0 0; font: 400 40px/1.2 'Newsreader', Georgia, serif; color: #F6F3E8; font-variation-settings: 'opsz' 48; }
+.lead em { font-style: italic; }
+.foot { margin-top: 24px; display: flex; align-items: center; gap: 18px; font: 500 16px/1 'IBM Plex Mono', monospace; letter-spacing: .16em; color: #C5D3CB; }
+.foot .rule { width: 88px; height: 4px; background: #C97A3A; }
+/* evidence column: one card per project family */
+.cards { position: absolute; left: 900px; top: 28px; width: 620px; display: flex; flex-direction: column; gap: 12px; }
+.card { height: 104px; box-sizing: border-box; border: 1px solid rgba(143,175,158,.35); border-radius: 12px;
+  background: rgba(43,47,46,.55); display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 22px; padding: 0 24px 0 20px; }
+.viz { width: 150px; height: 68px; }
+.tag { font: 500 12px/1 'IBM Plex Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #8FAF9E; }
+.val { margin-top: 8px; font: 400 34px/1 'Newsreader', Georgia, serif; color: #FBF9F4; }
+.lbl { margin-top: 6px; font: 400 15px/1.2 'IBM Plex Sans', sans-serif; color: #C5D3CB; }
+</style>
+</head>
+<body>
+<div class="bn">
+  <svg class="arc" viewBox="0 0 800 800" fill="none" aria-hidden="true">
+    <circle cx="400" cy="400" r="380" stroke="#8FAF9E" stroke-opacity=".22" stroke-width="2"/>
+    <circle cx="400" cy="400" r="270" stroke="#8FAF9E" stroke-opacity=".16" stroke-width="2"/>
+  </svg>
+  <div class="grid"></div>
+
+  <div class="sym">__SYMBOL__</div>
+  <div class="txt">
+    <p class="eyebrow">Industrial engineering · Procurement · Data</p>
+    <h1 class="name">Stephany Alves</h1>
+    <p class="lead">Complexity, made <em>clear.</em></p>
+    <div class="foot"><span class="rule"></span><span>SIGNAL &amp; STRUCTURE</span></div>
+  </div>
+
+  <div class="cards">
+    <!-- Olist: Pareto of supplier spend -->
+    <div class="card">
+      <svg class="viz" viewBox="0 0 150 68" aria-hidden="true">
+        <g fill="#8FAF9E">
+          <rect x="4" y="10" width="14" height="54" rx="1"/><rect x="22" y="26" width="14" height="38" rx="1"/>
+          <rect x="40" y="38" width="14" height="26" rx="1"/><rect x="58" y="46" width="14" height="18" rx="1"/>
+          <rect x="76" y="52" width="14" height="12" rx="1" opacity=".6"/><rect x="94" y="56" width="14" height="8" rx="1" opacity=".5"/>
+          <rect x="112" y="58" width="14" height="6" rx="1" opacity=".4"/><rect x="130" y="60" width="14" height="4" rx="1" opacity=".35"/>
+        </g>
+        <polyline points="11,40 29,22 47,13 65,8 83,6 101,5 119,4.5 137,4" fill="none" stroke="#C97A3A" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="47" cy="13" r="3.5" fill="#C97A3A"/>
+      </svg>
+      <div><div class="tag">Olist · supplier scorecard</div><div class="val">60 of 633</div><div class="lbl">sellers to act on first, by spend and score</div></div>
+    </div>
+    <!-- Mine-to-port: network flow -->
+    <div class="card">
+      <svg class="viz" viewBox="0 0 150 68" aria-hidden="true">
+        <g stroke="#8FAF9E" stroke-width="2" fill="none" stroke-opacity=".8">
+          <path d="M14 12 L56 34 M14 34 L56 34 M14 56 L56 34 M56 34 L98 34 M98 34 L138 16 M98 34 L138 52"/>
+        </g>
+        <path d="M14 12 L56 34 L98 34" stroke="#C97A3A" stroke-width="3" fill="none"/>
+        <g fill="#06402B" stroke="#8FAF9E" stroke-width="2">
+          <circle cx="14" cy="34" r="6"/><circle cx="14" cy="56" r="6"/><circle cx="138" cy="16" r="6"/><circle cx="138" cy="52" r="6"/>
+        </g>
+        <circle cx="14" cy="12" r="7" fill="#C97A3A"/><rect x="50" y="28" width="12" height="12" rx="2" fill="#F6F3E8"/>
+        <rect x="92" y="28" width="12" height="12" rx="2" fill="#C97A3A"/>
+      </svg>
+      <div><div class="tag">Mine-to-port · linear program</div><div class="val">US$ 35.2M / month</div><div class="lbl">from more high-grade mine and rail capacity</div></div>
+    </div>
+    <!-- Renewal cockpit: budget-to-landing waterfall -->
+    <div class="card">
+      <svg class="viz" viewBox="0 0 150 68" aria-hidden="true">
+        <line x1="2" y1="64" x2="148" y2="64" stroke="#8FAF9E" stroke-opacity=".5"/>
+        <rect x="6" y="22" width="22" height="42" rx="1" fill="#8FAF9E"/>
+        <rect x="36" y="22" width="22" height="6" rx="1" fill="#F6F3E8"/>
+        <rect x="66" y="8" width="22" height="20" rx="1" fill="#C97A3A"/>
+        <rect x="96" y="4" width="22" height="4" rx="1" fill="#C97A3A" opacity=".7"/>
+        <rect x="124" y="4" width="22" height="60" rx="1" fill="#8FAF9E" opacity=".75"/>
+        <path d="M28 22 H36 M58 28 H66 M88 8 H96 M118 4 H124" stroke="#C5D3CB" stroke-dasharray="2 2"/>
+      </svg>
+      <div><div class="tag">Renewal cockpit · live app</div><div class="val">BRL 1.04M / year</div><div class="lbl">from 15 contracts renewing within 120 days</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
