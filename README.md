@@ -365,7 +365,7 @@ Every project starts from a business question, organizes the data that answers i
 2. 🔨 [procurement-concentration-analytics](https://github.com/stephanyalves-eng/procurement-concentration-analytics): [Add the 20-second project summary to the README](https://github.com/stephanyalves-eng/procurement-concentration-analytics/commit/3aac3b70f0ca42f4fded85a089b9f35a7a25b0e3) · <sub>Dec 10, 2026</sub>
 3. 🔨 [tcc-simplified-slp](https://github.com/stephanyalves-eng/tcc-simplified-slp): [Merge pull request #1 from stephanyalves-eng/stephanyalves-eng-compliance-governance-revi…](https://github.com/stephanyalves-eng/tcc-simplified-slp/commit/86fcee704713f869f26bae46847f444af7a99571) · <sub>Dec 9, 2026</sub>
 4. 🔨 [fintech-analytics-lab](https://github.com/stephanyalves-eng/fintech-analytics-lab): [Merge pull request #1 from stephanyalves-eng/stephanyalves-eng-compliance-governance-revi…](https://github.com/stephanyalves-eng/fintech-analytics-lab/commit/94e813f5cf3021add1807669ac51b3e66083a41d) · <sub>Dec 9, 2026</sub>
-5. 🔨 [aeroquote-compass](https://github.com/stephanyalves-eng/aeroquote-compass): [Merge pull request #2 from stephanyalves-eng/stephanyalves-eng-governance-compliance-revi…](https://github.com/stephanyalves-eng/aeroquote-compass/commit/e3003bcea842812149926eb6e104bc4e64fa8c54) · <sub>Dec 9, 2026</sub>
+5. 🔨 [procurement-market-briefs](https://github.com/stephanyalves-eng/procurement-market-briefs): [Merge pull request #3 from stephanyalves-eng/portfolio-video](https://github.com/stephanyalves-eng/procurement-market-briefs/commit/822f14bd013665318ee05d1c6065ad4b85c60cff) · <sub>Dec 7, 2026</sub>
 <!--END_SECTION:activity-->
 
 </details>
