@@ -199,14 +199,14 @@
 
 ### 05 · ✍️ Latest writing
 
-<!-- The list below is refreshed daily from the Medium and DEV feeds by .github/workflows/latest-writing.yml -->
+<!-- The list below is refreshed daily from the Medium, DEV and Substack feeds by .github/workflows/latest-writing.yml -->
 <!-- BLOG-POST-LIST:START -->
 - [Splitting a budget overrun into price, volume and unbudgeted spend, exact to the cent](https://dev.to/stephanyalves/splitting-a-budget-overrun-into-price-volume-and-unbudgeted-spend-exact-to-the-cent-2kl3) · <sub>Dec 8, 2026</sub>
 - [Testing deterministic business rules: what a self-audit found in my procurement app](https://dev.to/stephanyalves/testing-deterministic-business-rules-what-a-self-audit-found-in-my-procurement-app-55l5) · <sub>Dec 4, 2026</sub>
 - [From comparing quotes to releasing the PO: what changed in AeroQuote Compass v2](https://medium.com/@stephany.alves/from-comparing-quotes-to-releasing-the-po-what-changed-in-aeroquote-compass-v2-26ba14bb814b?source=rss-47b95d0f4e54------2) · <sub>Dec 1, 2026</sub>
 - [AI extracts. Code calculates. You decide. Building a procurement copilot that never lets the LLM do the math](https://dev.to/stephanyalves/ai-extracts-code-calculates-you-decide-building-a-procurement-copilot-that-never-lets-the-llm-do-1eak) · <sub>Nov 28, 2026</sub><!-- BLOG-POST-LIST:END -->
 
-<sub>More on [Medium](https://medium.com/@stephany.alves) and [DEV](https://dev.to/stephanyalves).</sub>
+<sub>More on [Medium](https://medium.com/@stephany.alves), [DEV](https://dev.to/stephanyalves) and [Substack](https://signalstructuredispatch.substack.com/).</sub>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
